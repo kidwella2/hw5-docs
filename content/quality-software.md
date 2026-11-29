@@ -4,6 +4,7 @@ html: true
 size: 4:3
 paginate: true
 title: "High-Quality Software"
+draft: true
 ---
 
 # High-Quality Software
