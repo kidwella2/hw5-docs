@@ -91,6 +91,24 @@ Process manages complexity **over time**.
 
 ---
 
+## Choose the Feedback Cycle
+
+- Late integration and testing can make mismatched assumptions expensive to fix.
+- Small, end-to-end slices expose problems earlier and create opportunities for feedback.
+- Risk, regulation, and stakeholder access affect how much planning and control a team needs.
+- Iteration also costs time: teams need disciplined tests, coordination, and regular feedback.
+
+---
+
+## Agile, Scrum, and DevOps
+
+- Agile is a set of values and principles; Scrum is one framework, not a guarantee of agility.
+- Reviews and retrospectives matter when teams use what they learn to adapt.
+- CI and automated tests shorten the path from change to useful feedback.
+- Containers, scripts, and delivery pipelines improve repeatability, but add maintenance and do not remove monitoring or release judgment.
+
+---
+
 ## CI/CD
 
 CI/CD automates work that supports frequent delivery:
@@ -143,6 +161,9 @@ Define quality goals, measure results, and verify that the software meets users'
 
 ## Source
 
-[CSC 640: High Quality Software](https://github.com/nkuase/csc640/blob/main/pdf/1%20High%20Quality%20Software/0%20%20csc640_talk.pdf)
+[HW2 answers](https://github.com/kidwella2/hw5-docs/tree/main/evidence/hw2)
 
-This summary was drafted with AI assistance.
+The software-process discussion is informed by the author's HW2 answers to
+"Waterfall to Agile" and "Scrum and DevOps." The author reports that Copilot
+helped locate answers in the course PDFs and that the answers were written
+after reading those materials. This presentation was drafted with AI assistance.
