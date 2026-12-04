@@ -114,6 +114,34 @@ Design manages complexity **in the structure** of software.
 
 ---
 
+## OOP Design: APIE
+
+Object-oriented design uses four principles to manage complexity:
+
+- **Abstraction:** Focus on essential details; hide what users of a module do not need.
+- **Polymorphism:** Use one interface for different implementations, avoiding type-check branches.
+- **Inheritance:** Share and extend behavior when there is a true "is-a" relationship.
+- **Encapsulation:** Keep data and its operations together, controlling access to internal details.
+
+---
+
+## Design for Change
+
+- Make dependencies explicit with **dependency injection** to reduce hidden coupling and improve testability.
+- Prefer **composition** ("has-a") when parts can change independently.
+- Use inheritance thoughtfully; overusing it can create a class explosion.
+
+---
+
+## Requirements and Testing
+
+- Understand the problem domain before designing; prototypes help reveal unknown requirements.
+- **User stories** describe a role, goal, and benefit. Use-case diagrams clarify actors and system scope.
+- Use unit, integration, and acceptance tests; rerun tests after changes to catch regressions.
+- Test edge cases. Tests reduce risk, but cannot guarantee bug-free software.
+
+---
+
 ## High-Level Tools and Automation
 
 - High-level languages let tools handle low-level details.
@@ -144,5 +172,7 @@ Define quality goals, measure results, and verify that the software meets users'
 ## Source
 
 [CSC 640: High Quality Software](https://github.com/nkuase/csc640/blob/main/pdf/1%20High%20Quality%20Software/0%20%20csc640_talk.pdf)
+
+[HW2 APIEC answers](https://github.com/kidwella2/hw5-docs/tree/main/evidence/hw2/3.%20APIEC)
 
 This summary was drafted with AI assistance.
