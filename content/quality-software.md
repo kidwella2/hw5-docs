@@ -118,10 +118,10 @@ Design manages complexity **in the structure** of software.
 
 Object-oriented design uses four principles to manage complexity:
 
-- **Abstraction:** Focus on essential details; hide what users of a module do not need.
-- **Polymorphism:** Use one interface for different implementations, avoiding type-check branches.
-- **Inheritance:** Share and extend behavior when there is a true "is-a" relationship.
-- **Encapsulation:** Keep data and its operations together, controlling access to internal details.
+- **Abstraction:** Focus on essential details; hide what users of a module do not need. Use when a complex system needs a simpler interface.
+- **Polymorphism:** Use one interface for different implementations, avoiding type-check branches. Use when different types need to respond to the same operation in their own way.
+- **Inheritance:** Share and extend behavior when there is a true "is-a" relationship. Use when a subtype can safely share its base type's behavior.
+- **Encapsulation:** Keep data and its operations together, controlling access to internal details. Use when state should only change through defined operations.
 
 ---
 
@@ -130,6 +130,20 @@ Object-oriented design uses four principles to manage complexity:
 - Make dependencies explicit with **dependency injection** to reduce hidden coupling and improve testability.
 - Prefer **composition** ("has-a") when parts can change independently.
 - Use inheritance thoughtfully; overusing it can create a class explosion.
+
+---
+
+## SOLID Principles
+
+SOLID helps make software easier to change and extend:
+
+- **Single Responsibility Principle (SRP):** Give each module one responsibility. Use when a module has multiple unrelated reasons to change.
+- **Open/Closed Principle (OCP):** Extend behavior without repeatedly modifying stable code. Use when new variations are expected and existing behavior should remain stable.
+- **Liskov Substitution Principle (LSP):** Make sure a subtype can replace its base type without surprises. Use when designing or reviewing subtypes.
+- **Interface Segregation Principle (ISP):** Keep interfaces focused; do not force clients to use methods they do not need. Use when clients need different subsets of an interface.
+- **Dependency Inversion Principle (DIP):** Depend on abstractions, not concrete implementations. Use when high-level logic should work with swappable implementations.
+
+Apply these where they help; using them everywhere can add unnecessary complexity.
 
 ---
 
@@ -174,5 +188,7 @@ Define quality goals, measure results, and verify that the software meets users'
 [CSC 640: High Quality Software](https://github.com/nkuase/csc640/blob/main/pdf/1%20High%20Quality%20Software/0%20%20csc640_talk.pdf)
 
 [HW2 APIEC answers](https://github.com/kidwella2/hw5-docs/tree/main/evidence/hw2/3.%20APIEC)
+
+[HW2 SOLID answers](https://github.com/kidwella2/hw5-docs/tree/main/evidence/hw2/4.%20SOLID)
 
 This summary was drafted with AI assistance.
