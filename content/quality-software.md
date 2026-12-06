@@ -91,6 +91,24 @@ Process manages complexity **over time**.
 
 ---
 
+## Choose the Feedback Cycle
+
+- Late integration and testing can make mismatched assumptions expensive to fix.
+- Small, end-to-end slices expose problems earlier and create opportunities for feedback.
+- Risk, regulation, and stakeholder access affect how much planning and control a team needs.
+- Iteration also costs time: teams need disciplined tests, coordination, and regular feedback.
+
+---
+
+## Agile, Scrum, and DevOps
+
+- Agile is a set of values and principles; Scrum is one framework, not a guarantee of agility.
+- Reviews and retrospectives matter when teams use what they learn to adapt.
+- CI and automated tests shorten the path from change to useful feedback.
+- Containers, scripts, and delivery pipelines improve repeatability, but add maintenance and do not remove monitoring or release judgment.
+
+---
+
 ## CI/CD
 
 CI/CD automates work that supports frequent delivery:
@@ -137,11 +155,11 @@ Object-oriented design uses four principles to manage complexity:
 
 SOLID helps make software easier to change and extend:
 
-- **Single Responsibility Principle (SRP):** Give each module one responsibility. Use when a module has multiple unrelated reasons to change.
-- **Open/Closed Principle (OCP):** Extend behavior without repeatedly modifying stable code. Use when new variations are expected and existing behavior should remain stable.
-- **Liskov Substitution Principle (LSP):** Make sure a subtype can replace its base type without surprises. Use when designing or reviewing subtypes.
-- **Interface Segregation Principle (ISP):** Keep interfaces focused; do not force clients to use methods they do not need. Use when clients need different subsets of an interface.
-- **Dependency Inversion Principle (DIP):** Depend on abstractions, not concrete implementations. Use when high-level logic should work with swappable implementations.
+- **Single Responsibility Principle:** Give each module one responsibility. Use when a module has multiple unrelated reasons to change.
+- **Open/Closed Principle:** Extend behavior without repeatedly modifying stable code. Use when new variations are expected and existing behavior should remain stable.
+- **Liskov Substitution Principle:** Make sure a subtype can replace its base type without surprises. Use when designing or reviewing subtypes.
+- **Interface Segregation Principle:** Keep interfaces focused; do not force clients to use methods they do not need. Use when clients need different subsets of an interface.
+- **Dependency Inversion Principle:** Depend on abstractions, not concrete implementations. Use when high-level logic should work with swappable implementations.
 
 Apply these where they help; using them everywhere can add unnecessary complexity.
 
@@ -175,6 +193,20 @@ These tools help manage complexity; they do not replace application-specific dec
 
 ---
 
+## High-Level Languages and UI Components
+
+- High-level languages abstract machine details; JavaScript runs in the
+  browser, TypeScript adds static checks, and React organizes UI into
+  components.
+- Use JavaScript for small scripts, TypeScript when static checks help a
+  growing codebase, and React when interactive UI benefits from components.
+- Static types can catch mismatches during compilation, but tests are still
+  needed to verify behavior.
+- Components separate responsibilities, but add structure and tooling.
+- HW3 uses one small app to illustrate these ideas.
+
+---
+
 ## Verify Quality
 
 Process, design, and automation help, but they do not guarantee quality.
@@ -183,12 +215,12 @@ Define quality goals, measure results, and verify that the software meets users'
 
 ---
 
-## Source
+## Sources
 
 [CSC 640: High Quality Software](https://github.com/nkuase/csc640/blob/main/pdf/1%20High%20Quality%20Software/0%20%20csc640_talk.pdf)
 
-[HW2 APIEC answers](https://github.com/kidwella2/hw5-docs/tree/main/evidence/hw2/3.%20APIEC)
+[HW2 answers](https://github.com/kidwella2/hw5-docs/tree/main/evidence/hw2)
 
-[HW2 SOLID answers](https://github.com/kidwella2/hw5-docs/tree/main/evidence/hw2/4.%20SOLID)
+[HW3 submission evidence](https://github.com/kidwella2/hw5-docs/tree/main/evidence/hw3)
 
 This summary was drafted with AI assistance.

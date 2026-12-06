@@ -132,6 +132,48 @@ Design manages complexity **in the structure** of software.
 
 ---
 
+## OOP Design: APIE
+
+Object-oriented design uses four principles to manage complexity:
+
+- **Abstraction:** Focus on essential details; hide what users of a module do not need. Use when a complex system needs a simpler interface.
+- **Polymorphism:** Use one interface for different implementations, avoiding type-check branches. Use when different types need to respond to the same operation in their own way.
+- **Inheritance:** Share and extend behavior when there is a true "is-a" relationship. Use when a subtype can safely share its base type's behavior.
+- **Encapsulation:** Keep data and its operations together, controlling access to internal details. Use when state should only change through defined operations.
+
+---
+
+## Design for Change
+
+- Make dependencies explicit with **dependency injection** to reduce hidden coupling and improve testability.
+- Prefer **composition** ("has-a") when parts can change independently.
+- Use inheritance thoughtfully; overusing it can create a class explosion.
+
+---
+
+## SOLID Principles
+
+SOLID helps make software easier to change and extend:
+
+- **Single Responsibility Principle:** Give each module one responsibility. Use when a module has multiple unrelated reasons to change.
+- **Open/Closed Principle:** Extend behavior without repeatedly modifying stable code. Use when new variations are expected and existing behavior should remain stable.
+- **Liskov Substitution Principle:** Make sure a subtype can replace its base type without surprises. Use when designing or reviewing subtypes.
+- **Interface Segregation Principle:** Keep interfaces focused; do not force clients to use methods they do not need. Use when clients need different subsets of an interface.
+- **Dependency Inversion Principle:** Depend on abstractions, not concrete implementations. Use when high-level logic should work with swappable implementations.
+
+Apply these where they help; using them everywhere can add unnecessary complexity.
+
+---
+
+## Requirements and Testing
+
+- Understand the problem domain before designing; prototypes help reveal unknown requirements.
+- **User stories** describe a role, goal, and benefit. Use-case diagrams clarify actors and system scope.
+- Use unit, integration, and acceptance tests; rerun tests after changes to catch regressions.
+- Test edge cases. Tests reduce risk, but cannot guarantee bug-free software.
+
+---
+
 ## High-Level Tools and Automation
 
 - High-level languages let tools handle low-level details.
@@ -151,6 +193,20 @@ These tools help manage complexity; they do not replace application-specific dec
 
 ---
 
+## High-Level Languages and UI Components
+
+- High-level languages abstract machine details; JavaScript runs in the
+  browser, TypeScript adds static checks, and React organizes UI into
+  components.
+- Use JavaScript for small scripts, TypeScript when static checks help a
+  growing codebase, and React when interactive UI benefits from components.
+- Static types can catch mismatches during compilation, but tests are still
+  needed to verify behavior.
+- Components separate responsibilities, but add structure and tooling.
+- HW3 uses one small app to illustrate these ideas.
+
+---
+
 ## Verify Quality
 
 Process, design, and automation help, but they do not guarantee quality.
@@ -159,11 +215,12 @@ Define quality goals, measure results, and verify that the software meets users'
 
 ---
 
-## Source
+## Sources
+
+[CSC 640: High Quality Software](https://github.com/nkuase/csc640/blob/main/pdf/1%20High%20Quality%20Software/0%20%20csc640_talk.pdf)
 
 [HW2 answers](https://github.com/kidwella2/hw5-docs/tree/main/evidence/hw2)
 
-The software-process discussion is informed by the author's HW2 answers to
-"Waterfall to Agile" and "Scrum and DevOps." The author reports that Copilot
-helped locate answers in the course PDFs and that the answers were written
-after reading those materials. This presentation was drafted with AI assistance.
+[HW3 submission evidence](https://github.com/kidwella2/hw5-docs/tree/main/evidence/hw3)
+
+This summary was drafted with AI assistance.
