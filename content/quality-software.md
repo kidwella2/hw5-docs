@@ -27,9 +27,8 @@ Software engineering is **managing complexity** to deliver quality products.
 
 High-quality software meets users' needs across multiple quality attributes.
 
-- Bugs are easy to find and fix.
-- Features are easy to add or change.
-- Maintainability matters, but it does not guarantee other qualities.
+- Maintainability makes bugs easier to fix and features safer to add.
+- Maintainability does not replace reliability, security, usability, or performance.
 
 ---
 
@@ -47,9 +46,6 @@ High-quality software meets users' needs across multiple quality attributes.
 - **Security:** Is it protected from misuse?
 - **Compatibility:** Does it work with other systems?
 - **Portability:** Can it work in other environments?
-- **Maintainability:** Can developers fix and change it safely?
-
-Complexity makes maintenance harder and can eventually harm other qualities.
 
 ---
 
@@ -84,28 +80,19 @@ Unknown unknowns are things we do not yet know we need to learn.
 
 Process manages complexity **over time**.
 
-- A single-pass plan can be disrupted by unknown unknowns.
-- Iterative development builds in small, usable slices.
-- Feedback, collaboration, and adaptation help teams learn and adjust.
-- Teams may use Agile, hybrid, or plan-driven processes as needed.
-
----
-
-## Choose the Feedback Cycle
-
-- Late integration and testing can make mismatched assumptions expensive to fix.
-- Small, end-to-end slices expose problems earlier and create opportunities for feedback.
-- Risk, regulation, and stakeholder access affect how much planning and control a team needs.
-- Iteration also costs time: teams need disciplined tests, coordination, and regular feedback.
+- Waterfall can fit stable requirements; change and late integration or testing can make fixes costly.
+- Iterative development delivers small, end-to-end slices that expose assumptions earlier.
+- Spiral development emphasizes risk; Agile, hybrid, and plan-driven approaches fit different needs for feedback and control.
+- Iteration also requires regular feedback, coordination, and disciplined testing.
 
 ---
 
 ## Agile, Scrum, and DevOps
 
-- Agile is a set of values and principles; Scrum is one framework, not a guarantee of agility.
-- Reviews and retrospectives matter when teams use what they learn to adapt.
-- CI and automated tests shorten the path from change to useful feedback.
-- Containers, scripts, and delivery pipelines improve repeatability, but add maintenance and do not remove monitoring or release judgment.
+- Agile is a set of values; Scrum is one framework for applying them, not a guarantee of agility.
+- Reviews and retrospectives help when teams act on what they learn.
+- DevOps shares responsibility between development and operations.
+- Containers and scripts improve repeatability, but need maintenance and do not replace monitoring or release judgment.
 
 ---
 
@@ -128,7 +115,6 @@ Design manages complexity **in the structure** of software.
 - Divide the system into modules with clear interfaces.
 - Keep interfaces small and stable, and hide internal details.
 - Reduce coupling so changes in one module affect fewer others.
-- Good modularity helps teams find bugs and add features.
 
 ---
 
@@ -136,74 +122,48 @@ Design manages complexity **in the structure** of software.
 
 Object-oriented design uses four principles to manage complexity:
 
-- **Abstraction:** Focus on essential details; hide what users of a module do not need. Use when a complex system needs a simpler interface.
-- **Polymorphism:** Use one interface for different implementations, avoiding type-check branches. Use when different types need to respond to the same operation in their own way.
-- **Inheritance:** Share and extend behavior when there is a true "is-a" relationship. Use when a subtype can safely share its base type's behavior.
-- **Encapsulation:** Keep data and its operations together, controlling access to internal details. Use when state should only change through defined operations.
+- **Abstraction:** Expose essential details through a simpler interface.
+- **Polymorphism:** Let different implementations respond through a shared interface.
+- **Inheritance:** Share behavior through a safe "is-a" relationship.
+- **Encapsulation:** Keep state and its operations together, with controlled access.
 
 ---
 
 ## Design for Change
 
-- Make dependencies explicit with **dependency injection** to reduce hidden coupling and improve testability.
-- Prefer **composition** ("has-a") when parts can change independently.
-- Use inheritance thoughtfully; overusing it can create a class explosion.
+- **Dependency injection** makes dependencies explicit and easier to replace or test.
+- **Composition** keeps parts that change independently separate.
+- Deep inheritance can create a class explosion, so use it carefully.
 
 ---
 
 ## SOLID Principles
 
-SOLID helps make software easier to change and extend:
+SOLID can guide design for change, but applying every principle mechanically can add complexity:
 
-- **Single Responsibility Principle:** Give each module one responsibility. Use when a module has multiple unrelated reasons to change.
-- **Open/Closed Principle:** Extend behavior without repeatedly modifying stable code. Use when new variations are expected and existing behavior should remain stable.
-- **Liskov Substitution Principle:** Make sure a subtype can replace its base type without surprises. Use when designing or reviewing subtypes.
-- **Interface Segregation Principle:** Keep interfaces focused; do not force clients to use methods they do not need. Use when clients need different subsets of an interface.
-- **Dependency Inversion Principle:** Depend on abstractions, not concrete implementations. Use when high-level logic should work with swappable implementations.
-
-Apply these where they help; using them everywhere can add unnecessary complexity.
+- **Single Responsibility Principle:** Give each module one responsibility and one main reason to change.
+- **Open/Closed Principle:** Extend stable behavior without repeatedly modifying it.
+- **Liskov Substitution Principle:** A subtype should replace its base type without surprising behavior.
+- **Interface Segregation Principle:** Keep interfaces focused on what each client needs.
+- **Dependency Inversion Principle:** Make high-level logic depend on abstractions, not concrete implementations.
 
 ---
 
 ## Requirements and Testing
 
-- Understand the problem domain before designing; prototypes help reveal unknown requirements.
+- Clarify the problem domain before designing; prototypes help uncover unknown requirements.
 - **User stories** describe a role, goal, and benefit. Use-case diagrams clarify actors and system scope.
-- Use unit, integration, and acceptance tests; rerun tests after changes to catch regressions.
-- Test edge cases. Tests reduce risk, but cannot guarantee bug-free software.
+- Unit, integration, and acceptance tests catch different kinds of problems.
+- Rerun tests after changes and check edge cases; testing reduces risk but cannot guarantee bug-free software.
 
 ---
 
 ## High-Level Tools and Automation
 
-- High-level languages let tools handle low-level details.
-- Frameworks provide shared structure and reusable components.
-- Automated tests and static analysis check work repeatedly.
-- Automation reduces repetitive, error-prone manual work.
-
----
-
-## Examples of Tools
-
-- **TypeScript:** Checks types before JavaScript runs.
-- **React:** Updates the user interface as state changes.
-- **Laravel:** Provides conventions and tools for common web application tasks.
-
-These tools help manage complexity; they do not replace application-specific decisions.
-
----
-
-## High-Level Languages and UI Components
-
-- High-level languages abstract machine details; JavaScript runs in the
-  browser, TypeScript adds static checks, and React organizes UI into
-  components.
-- Use JavaScript for small scripts, TypeScript when static checks help a
-  growing codebase, and React when interactive UI benefits from components.
-- Static types can catch mismatches during compilation, but tests are still
-  needed to verify behavior.
-- Components separate responsibilities, but add structure and tooling.
-- HW3 uses one small app to illustrate these ideas.
+- High-level languages abstract low-level details; frameworks provide shared structure and reusable components.
+- JavaScript suits small scripts; TypeScript adds static checks for growing codebases; React organizes interactive UI into components; Laravel provides web application conventions.
+- Automated tests and static analysis repeat checks, but they require maintenance and do not guarantee quality.
+- HW3 uses one small app to illustrate what languages and UI frameworks add.
 
 ---
 
