@@ -175,6 +175,24 @@ Define quality goals, measure results, and verify that the software meets users'
 
 ---
 
+## HW4: Design and Automation
+
+- Stage 1 uses PHP/PDO. Stage 2 uses Laravel for routing, models, and authentication.
+- Scripts and Docker Compose make setup repeatable, but add dependencies and maintenance.
+- The conversion script copies a prepared implementation.
+
+[Stage 1 and Stage 2 comparison](https://github.com/kidwella2/personal-finance-api/blob/main/presentation/comparison.md)
+
+---
+
+## HW4: Acceptance and Limits
+
+- [Acceptance criteria](https://github.com/kidwella2/personal-finance-api/blob/main/plan/acceptance.md) define expected API behavior and errors.
+- Saved results: [Stage 1](https://github.com/kidwella2/personal-finance-api/blob/main/code/tests/javascript/test_results.txt) and [Stage 2 with Docker](https://github.com/kidwella2/personal-finance-api/blob/main/code/tests/javascript/stage2_test_results.txt) each passed 30 tests with 0 failures.
+- These are recorded results, not a new test run. Passing tests does not prove security or cover every situation.
+
+---
+
 ## Sources
 
 [CSC 640: High Quality Software](https://github.com/nkuase/csc640/blob/main/pdf/1%20High%20Quality%20Software/0%20%20csc640_talk.pdf)
