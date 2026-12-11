@@ -1,5 +1,6 @@
 ---
 title: "Software Process"
+weight: 2
 ---
 
 A software process is how a team plans, builds, tests, and improves software.
@@ -19,6 +20,12 @@ feedback, coordination, and testing.
 Spiral development focuses on risk. Agile focuses on teamwork, feedback, and
 adapting to change. Neither is always best: safety-critical or regulated work
 may need more planning and records.
+
+HW4 applied this in small steps. The
+[Stage 2 plan](https://github.com/kidwella2/personal-finance-api/blob/main/plan/HW4_plan_stage2.md)
+has four milestones with planned and actual dates, and the same acceptance
+tests were rerun at the Laravel and Docker milestones to confirm behavior had
+not changed. The cost is keeping the plan and tests up to date.
 
 ## Practices and Automation
 

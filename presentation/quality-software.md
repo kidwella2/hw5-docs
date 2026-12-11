@@ -4,7 +4,6 @@ html: true
 size: 4:3
 paginate: true
 title: "High-Quality Software"
-draft: true
 ---
 
 # High-Quality Software
@@ -34,18 +33,19 @@ High-quality software meets users' needs across multiple quality attributes.
 
 ## Quality Attributes
 
-- **Functional suitability:** Does it do what users need?
-- **Reliability:** Does it keep working?
-- **Performance efficiency:** Is it fast enough and mindful of resources?
-- **Usability and accessibility:** Can people understand and use it?
+- **Functional suitability:** Correct features solve the user's problem.
+- **Reliability:** Consistent behavior lets users depend on the software.
+- **Performance:** Suitable response time and resource use avoid delays and costs.
+- **Usability and accessibility:** People can understand and use the product.
 
 ---
 
 ## Quality Attributes
 
-- **Security:** Is it protected from misuse?
-- **Compatibility:** Does it work with other systems?
-- **Portability:** Can it work in other environments?
+- **Security:** Protect data and operations from misuse.
+- **Compatibility:** Work with required systems and data.
+- **Portability:** Run in intended environments without excessive rework.
+- **Maintainability:** Make changes and fixes safely as needs change.
 
 ---
 
@@ -139,13 +139,18 @@ Object-oriented design uses four principles to manage complexity:
 
 ## SOLID Principles
 
-SOLID can guide design for change, but applying every principle mechanically can add complexity:
+SOLID guides change, but applying it mechanically can add complexity:
 
-- **Single Responsibility Principle:** Give each module one responsibility and one main reason to change.
-- **Open/Closed Principle:** Extend stable behavior without repeatedly modifying it.
-- **Liskov Substitution Principle:** A subtype should replace its base type without surprising behavior.
-- **Interface Segregation Principle:** Keep interfaces focused on what each client needs.
-- **Dependency Inversion Principle:** Make high-level logic depend on abstractions, not concrete implementations.
+- **Single responsibility:** Give a module one main reason to change.
+- **Open/closed:** Extend stable behavior without repeatedly modifying it.
+- **Liskov substitution:** Subtypes must honor their base type's contract.
+
+---
+
+## SOLID Principles (continued)
+
+- **Interface segregation:** Keep interfaces focused on client needs.
+- **Dependency inversion:** High-level logic depends on abstractions.
 
 ---
 
@@ -160,10 +165,26 @@ SOLID can guide design for change, but applying every principle mechanically can
 
 ## High-Level Tools and Automation
 
-- High-level languages abstract low-level details; frameworks provide shared structure and reusable components.
-- JavaScript suits small scripts; TypeScript adds static checks for growing codebases; React organizes interactive UI into components; Laravel provides web application conventions.
-- Automated tests and static analysis repeat checks, but they require maintenance and do not guarantee quality.
-- HW3 uses one small app to illustrate what languages and UI frameworks add.
+- Languages abstract low-level details; frameworks provide reusable structure.
+- TypeScript adds static checks; React organizes UI components; Laravel provides web conventions.
+- Automated checks require maintenance and do not guarantee quality.
+- HW3 compares JavaScript, TypeScript, and React using one app.
+
+---
+
+## HW3: Types and Components
+
+- The [Todo type](https://github.com/kidwella2/hw5-docs/blob/main/evidence/hw3/typescript-todo/app.ts#L1-L5) requires a numeric ID; a string ID can be rejected before execution.
+- [React's App](https://github.com/kidwella2/hw5-docs/blob/main/evidence/hw3/react-todo/App.tsx) owns the list; `TodoInput` sends it new input.
+- Types cannot prove correct behavior; components and builds add complexity.
+
+---
+
+## HW3: Verification and Limits
+
+- TypeScript checks and the React production build succeed; they check types, not behavior.
+- Screenshots of [JavaScript](https://github.com/kidwella2/hw5-docs/blob/main/evidence/hw3/javascript-todo/js-todo.png), [TypeScript](https://github.com/kidwella2/hw5-docs/blob/main/evidence/hw3/typescript-todo/ts-todo.png), and [React](https://github.com/kidwella2/hw5-docs/blob/main/evidence/hw3/react-todo/react-todo.png) show the same features in all three.
+- They show one moment, not every input. [Details](https://kidwella2.github.io/hw5-docs/hw3-evidence/).
 
 ---
 
@@ -185,9 +206,27 @@ Define quality goals, measure results, and verify that the software meets users'
 
 ---
 
+## HW4: Process and Lessons
+
+- The [Stage 2 plan](https://github.com/kidwella2/personal-finance-api/blob/main/plan/HW4_plan_stage2.md) records four milestones; each finished on or before its planned date.
+- Milestone 1 [replaced fixed, non-expiring tokens](https://github.com/kidwella2/personal-finance-api/commit/a29ee87) with random, expiring ones.
+- Lesson: write criteria specific enough to catch weak implementations.
+
+---
+
+## What I Learned
+
+- A passing test proves only what it states.
+- Types check shape, not design: two HW3 apps find a todo by position, React by `id`.
+- The same app and tests make tool comparisons fair.
+- Keep it simple: tools remove some work but add setup and maintenance.
+
+---
+
 ## HW4: Acceptance and Limits
 
 - [Acceptance criteria](https://github.com/kidwella2/personal-finance-api/blob/main/plan/acceptance.md) define expected API behavior and errors.
+- Both saved runs report `401` for a request without a token.
 - Saved results: [Stage 1](https://github.com/kidwella2/personal-finance-api/blob/main/code/tests/javascript/test_results.txt) and [Stage 2 with Docker](https://github.com/kidwella2/personal-finance-api/blob/main/code/tests/javascript/stage2_test_results.txt) each passed 30 tests with 0 failures.
 - These are recorded results, not a new test run. Passing tests does not prove security or cover every situation.
 
